@@ -1,6 +1,6 @@
-## Module 1
+# Module 1
 
-# Lectures
+## Lectures
 * Introduction of the system
 * Configuration and namelists
 * Running under ecflow
@@ -8,22 +8,22 @@
 * Compilation ( if ready )
 * Easy plotting
 
-# Exercises
+## Exercises
 * Run on ATOS
 
-## Module 2
+# Module 2
 
-# Lectures
+## Lectures
 * Introducing a new task, configurations
 * Best practices for development
 
-# Excercises
+## Excercises
 * Add a task for
  
-## Module 3 
-# Lectures
+# Module 3 
+## Lectures
  * LUMI introduciton
  * GPU in the code
  * GPU in practice
 
-# Exercises
+## Exercises
