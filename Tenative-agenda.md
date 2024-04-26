@@ -22,8 +22,10 @@
  
 # Module 3 
 ## Lectures
- * LUMI introduciton
- * GPU in the code
- * GPU in practice
+ * LUMI introduction
+ * GPU - Crash Course
+ * OpenACC and the source-to-source translation approach
+ * Running on GPU from Deode-Prototype
+ * Alternative programming models: HIP and Gt4Py
 
 ## Exercises
