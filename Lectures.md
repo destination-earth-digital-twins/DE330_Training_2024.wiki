@@ -1,4 +1,4 @@
-# Module 1
+# Module 1: Getting started
 
 ## Lectures
 * Introduction of the system
@@ -10,17 +10,19 @@
 
 ## Exercises
 * Run on ATOS
+* TBA
 
-# Module 2
+# Module 2: 
 
 ## Lectures
 * Introducing a new task, configurations
 * Best practices for development
 
 ## Excercises
-* Add a task for
+* Add a task for ...
+* TBA
  
-# Module 3 
+# Module 3 : LUMI and GPU
 ## Lectures
  * LUMI introduction
  * GPU - Crash Course
