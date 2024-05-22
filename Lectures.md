@@ -1,29 +1,35 @@
-# Module 1: Getting started
+# Monday 17th of June: Getting started
 
-## Lectures
+## 9.00 Local welcome
+## Lectures 10.00 - 11.30 ( Link will follow )
 * Introduction of the system
 * Configuration and namelists
 * Running under ecflow
 * Running stand alone tasks
-* Compilation ( if ready )
 * Easy plotting
 
 ## Exercises
-* Run on ATOS
-* TBA
+* Various exercises on howto configure the system for your needs
 
-# Module 2: 
+## Online catchup 15.00 - 16.00 ( Link will follow )
+* Q&A session online for remote participants
 
-## Lectures
+# Tuesday 18th of June: Make changes
+
+## Lectures 9.00 - 10.30 ( Link will follow )
 * Introducing a new task, configurations
 * Best practices for development
 
 ## Excercises
 * Add a task for ...
 * TBA
+
+## Online catchup 15.00 - 16.00 ( Link will follow )
+* Q&A session online for remote participants
+
  
-# Module 3 : LUMI and GPU
-## Lectures
+# Wednesday 19th of June : LUMI and GPU
+## Lectures 9.00 - 10.30 ( Link will follow )
  * LUMI introduction
  * GPU - Crash Course
  * OpenACC and the source-to-source translation approach
