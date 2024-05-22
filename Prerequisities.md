@@ -11,5 +11,5 @@
 * Make a trial to install and use the [Deode-Prototype](https://github.com/destination-earth-digital-twins/Deode-Prototype/) on atos following the instructions in the [README](https://destination-earth-digital-twins.github.io/deode-prototype-docs/readme_link.html) and report problems [here](https://github.com/destination-earth-digital-twins/DE330_Training_2024/issues)
 
 ## To the training
-* Bring your own laptop
+* Bring your own laptop and access tokens required to login to the ECMWF HPC atos.
 
