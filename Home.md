@@ -33,12 +33,11 @@ Below you find the agenda for the training days. In the navigation bar to the ri
 
  
 ## Wednesday 19th of June : LUMI and GPU
+
 ### Lectures 9.00 - 10.30 ( Link will follow )
- * LUMI introduction
- * GPU - Crash Course
- * OpenACC and the source-to-source translation approach
- * Required modifications in the IAL code (refactoring)
- * Running on GPU from Deode-Prototype
- * Alternative programming models: HIP and Gt4Py
+ * The hybrid24 project by ECMWF ( Michael Lange )
+ * Code refactoring by MeteoFrance (Philippe Marginaud)
+ * Profiling by BSC ( NN )
 
 ### Exercises
+ * Running a forecast on Lumi-G (Denis Haumont)
