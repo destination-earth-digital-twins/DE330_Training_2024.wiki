@@ -40,3 +40,7 @@ Below you find the agenda for the training days. In the navigation bar to the ri
 
 ### Exercises
  * Running a forecast on Lumi-G (Denis Haumont)
+
+### Closing 16.00 - 17.00 
+ * Summary of the training
+
