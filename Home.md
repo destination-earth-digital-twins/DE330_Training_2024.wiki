@@ -13,7 +13,7 @@ Below you find the agenda for the training days. In the navigation bar to the ri
 * Easy plotting
 
 ### Exercises
-* Various exercises on howto configure the system for your needs
+* Various exercises on howto configure the system for your needs, will be available [here](https://github.com/destination-earth-digital-twins/DE330_Training_2024/tree/main/Exercises)
 
 ### Online catchup 15.00 - 16.00 ( Link will follow )
 * Q&A session online for remote participants
@@ -25,8 +25,7 @@ Below you find the agenda for the training days. In the navigation bar to the ri
 * Best practices for development
 
 ### Excercises
-* Add a task for ...
-* TBA
+* Various exercises on howto configure the system for your needs, will be available [here](https://github.com/destination-earth-digital-twins/DE330_Training_2024/tree/main/Exercises/Develop)
 
 ### Online catchup 15.00 - 16.00 ( Link will follow )
 * Q&A session online for remote participants
