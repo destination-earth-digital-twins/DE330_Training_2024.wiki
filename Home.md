@@ -5,29 +5,45 @@ Below you find the agenda for the training days. In the navigation bar to the ri
 ## Monday 17th of June: Getting started
 
 ### 9.00 Local welcome
-### Lectures 10.00 - 11.30 ( Link will follow )
-* Introduction of the system
-* Configuration and namelists
-* Running under ecflow
-* Running stand alone tasks
-* Easy plotting
+### Lectures 10.00 - 11.30 ( Link will follow ) (On the chat: Natalie)
+* Introduction of the system (Ulf)
+  * Some overview
+  * git practicals
+
+* Running on atos (Alex)
+  * under ecflow
+  * stand alone tasks
+  * Where to find files
+  * Run a small and large problems
+
+* Details (Florian)
+ * Configuration and 
+ * namelists
+ * What do we output
+
 
 ### Exercises
-* Various exercises on howto configure the system for your needs, will be available [here](https://github.com/destination-earth-digital-twins/DE330_Training_2024/tree/main/Exercises)
+* Plotting (Natalie if needed)
+* Various exercises on how to configure the system for your needs, will be available [here](https://github.com/destination-earth-digital-twins/DE330_Training_2024/tree/main/Exercises)
 
 ### Online catchup 15.00 - 16.00 ( Link will follow )
 * Q&A session online for remote participants
 
 ## Tuesday 18th of June: Make changes
 
-### Lectures 9.00 - 10.30 ( Link will follow )
-* Introducing a new task, configurations
-* Best practices for development
+### Lectures 9.00 - 10.30 ( Link(s) will follow ) (On the chat: Ulf/Natalie)
+* Modifications from a scientist (Natalie)
+
+* Introducing a new task (Alex)
+
+* Plugin (Ulf)
+
+* Best practices for development (Florian)
 
 ### Excercises
 * Various exercises on howto configure the system for your needs, will be available [here](https://github.com/destination-earth-digital-twins/DE330_Training_2024/tree/main/Exercises/Develop)
 
-### Online catchup 15.00 - 16.00 ( Link will follow )
+### Online catchup 15.00 - 16.00 ( Link(s) will follow )
 * Q&A session online for remote participants
 
  
