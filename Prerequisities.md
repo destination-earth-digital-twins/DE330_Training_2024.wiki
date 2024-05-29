@@ -7,7 +7,7 @@
 
 * Member of the msdeode group on atos, contact kpn@dmi.dk
 * Access to LUMI, see instructions [here](https://docs.google.com/document/d/1u018Owstx6AQMwnRIeHpoxq5zqPv1zEvuK78fsdp9cE/edit)
-* Access to the ecflow dev server, see instructions [here](https://destination-earth-digital-twins.github.io/deode-prototype-docs/lumi_link.html)
+* Access to the ecflow dev server on LUMI, see instructions [here](https://destination-earth-digital-twins.github.io/deode-prototype-docs/lumi_link.html)
 
 ## Once this is in place
 * Make a trial to install and use the [Deode-Prototype](https://github.com/destination-earth-digital-twins/Deode-Prototype/) on atos following the instructions in the [README](https://destination-earth-digital-twins.github.io/deode-prototype-docs/readme_link.html) and report problems [here](https://github.com/destination-earth-digital-twins/DE330_Training_2024/issues)
