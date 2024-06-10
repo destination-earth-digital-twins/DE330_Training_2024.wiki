@@ -4,23 +4,23 @@ Below you find the agenda for the training days. In the navigation bar to the ri
 
 ## Monday 17th of June: Getting started
 
-### 9.00 Local welcome
+### 9.00 Local welcome, coffee.
 ### Lectures 10.00 - 11.30 ( Link will follow ) (On the chat: Natalie)
 * Introduction of the system (Ulf)
   * Some overview
   * git practicals
 
 * Running on atos (Alex)
-  * under ecflow
-  * stand alone tasks
+  * Under ecflow
+  * Stand alone tasks
   * Where to find files
   * Run a small and large problems
 
 * Details (Florian)
- * Configuration and 
- * namelists
+ * Configuration and namelists
  * What do we output
 
+### Lunch 12.30
 
 ### Exercises
 * Plotting (Natalie if needed)
@@ -28,6 +28,8 @@ Below you find the agenda for the training days. In the navigation bar to the ri
 
 ### Online catchup 15.00 - 16.00 ( Link will follow )
 * Q&A session online for remote participants
+
+### 16.00 Coffee
 
 ## Tuesday 18th of June: Make changes
 
@@ -40,8 +42,16 @@ Below you find the agenda for the training days. In the navigation bar to the ri
 
 * Best practices for development (Florian)
 
+* Verification (Samuel)
+
+### 10.30 Coffee
+
 ### Excercises
 * Various exercises on howto configure the system for your needs, will be available [here](https://github.com/destination-earth-digital-twins/DE330_Training_2024/tree/main/Exercises/Develop)
+
+### 12.30 Lunch
+
+### Excercises continued
 
 ### Online catchup 15.00 - 16.00 ( Link(s) will follow )
 * Q&A session online for remote participants
@@ -54,9 +64,16 @@ Below you find the agenda for the training days. In the navigation bar to the ri
  * Code refactoring by MeteoFrance (Philippe Marginaud)
  * Profiling by BSC ( NN )
 
+### 10.30 Coffee
+
 ### Exercises
  * Running a forecast on Lumi-G (Denis Haumont)
 
+### 12.30 Lunch
+
+### Exercises continued
+
+### 15.30 Coffee
 ### Closing 16.00 - 17.00 
  * Summary of the training
 
