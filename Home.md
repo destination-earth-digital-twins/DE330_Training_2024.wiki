@@ -62,12 +62,13 @@ Below you find the agenda for the training days. In the navigation bar to the ri
 ### Lectures 9.00 - 10.30 ( [Link](https://meteo.webex.com/meteo-fr/j.php?MTID=meb76f2856631255680a2009f1542a808) )
  * The hybrid24 project by ECMWF ( Michael Lange )
  * Code refactoring by MeteoFrance (Philippe Marginaud)
- * Profiling by BSC ( NN )
+ * Basic GPU Profiling by BSC ( Okke van Eck )
 
 ### 10.30 Coffee
 
 ### Exercises
  * Running a forecast on Lumi-G (Denis Haumont)
+ * GPU Profiling on Lumi-G (Okke van Eck)
 
 ### 12.30 Lunch
 
