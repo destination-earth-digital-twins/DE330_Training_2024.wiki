@@ -17,8 +17,8 @@ Below you find the agenda for the training days. In the navigation bar to the ri
   * Run a small and large problems
 
 * Details (Florian)
- * Configuration and namelists
- * What do we output
+  * Configuration and namelists
+  * What do we output
 
 ### Lunch 12.30
 
