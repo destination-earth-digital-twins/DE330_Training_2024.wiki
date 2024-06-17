@@ -9,7 +9,7 @@ Below you find the agenda for the training days. In the navigation bar to the ri
 * [Introduction of the system](https://docs.google.com/presentation/d/1WtC-x3MDy7Kr3AYpzHxUZ0BCkEbkqwYR6HRyhFy202k/edit) (Ulf Andrae, SMHI)  
 * [Running on atos](https://docs.google.com/presentation/d/1jhM5urvJL934InYZUffF4xnUguNwDGHf5t_5yLHIwB4/edit#slide=id.p) (Alex Deckmyn, RMI)
 * [Configuration options](https://docs.google.com/presentation/d/14fXCJBKhkSo2N34PHAjCnuGde6eZsD7ZWAwt2Y93bk8/edit#slide=id.p) (Florian Weidle, Geosphere Austria)
-* Harp in DE330 (Samuel Viana, AEMET)
+* [Harp's point verification in DEODE](https://docs.google.com/presentation/d/1MZPiCGJqHyZ6UUNhq_R-c-ZxqC-TpnNd)  (Samuel Viana, AEMET)
 ### Lunch 12.30
 
 ### Exercises
