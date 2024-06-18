@@ -24,11 +24,8 @@ Various exercises on how to configure the system for your needs, will be availab
 
 ### Lectures 9.00 - 10.30 ( [Link](https://meteo.webex.com/meteo-fr/j.php?MTID=meb76f2856631255680a2009f1542a808) ) (On the chat: Ulf/Natalie)
 * [Towards some more science](https://docs.google.com/presentation/d/1Bk23IdOz_qaUgafl2tsAC1ncYQRVF76h_iGlJaXfeMI/edit#slide=id.p) (Natalie Theeuwes, KNMI)
-
 * [Introducing a new task](https://docs.google.com/presentation/d/1yspLmrJyAWWQZupA2t8v5Gu7SyATP5e3_w9XlYesxec/edit#slide=id.g2e4c64277f9_0_5) (Alex Deckmyn, RMI)
-
 * [Interface with the Deode-Workflow](https://docs.google.com/presentation/d/1yfbarJN1M3GQBg6sUz_oCw_KAMPyAfMawJ4CYKWd6lk/edit#slide=id.g211e7a8def1_0_0) (Ulf Andrae, SMHI)
-
 * [Best practices for development](https://docs.google.com/presentation/d/1gyEnp5sI4S3Mra4LTdkrJvU2rFxTFpcWjvs0Lngp8xU/edit?usp=drive_link) (Florian Weidle, Geosphere Austria)
 
 ### 10.30 Coffee
