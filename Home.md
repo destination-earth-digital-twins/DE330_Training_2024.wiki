@@ -52,7 +52,7 @@ Various exercises on how to configure the system for your needs, are available [
 
 ### Exercises
  * Running a forecast on Lumi-G (Denis Haumont)
- * GPU Profiling on Lumi-G (Okke van Eck)
+ * [GPU Profiling on Lumi-G](https://docs.google.com/presentation/d/1egpykWG5CVtbR0AFLSIY1I06aSB96m6hnKMy22NF_4o/edit?usp=sharing) (Okke van Eck, BSC)
 
 ### 12.30 Lunch
 
