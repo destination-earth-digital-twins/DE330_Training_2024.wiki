@@ -13,7 +13,7 @@ Below you find the agenda for the training days. In the navigation bar to the ri
 ### Lunch 12.30
 
 ### Exercises
-Various exercises on how to configure the system for your needs, will be available [here](https://github.com/destination-earth-digital-twins/DE330_Training_2024/tree/main/Exercises)
+Various exercises on how to configure the system for your needs, are available [here](https://github.com/destination-earth-digital-twins/DE330_Training_2024/tree/main/Exercises)
 
 ### Online catchup 15.00 - 16.00 ( [Link](https://meteo.webex.com/meteo-fr/j.php?MTID=meb76f2856631255680a2009f1542a808) )
 * Q&A session online for remote participants
@@ -31,7 +31,7 @@ Various exercises on how to configure the system for your needs, will be availab
 ### 10.30 Coffee
 
 ### Excercises
-* Various exercises on howto configure the system for your needs, will be available [here](https://github.com/destination-earth-digital-twins/DE330_Training_2024/tree/main/Exercises/Develop)
+* Some exercises on how to develop the system are available [here](https://github.com/destination-earth-digital-twins/DE330_Training_2024/tree/main/Exercises/Develop)
 
 ### 12.30 Lunch
 
