@@ -52,7 +52,9 @@ Various exercises on how to configure the system for your needs, are available [
 ### 10.30 Coffee
 
 ### Exercises
- * GPU Profiling on Lumi-G (Okke van Eck, BSC)
+ * GPU Profiling on Lumi-G (Okke van Eck, BSC)  
+[BSC_Assignment_Heat_Equation.pdf](https://github.com/user-attachments/files/15886281/BSC_Assignment_Heat_Equation.pdf)
+
 ### 12.00 Summary of the training ( [Link](https://meteo.webex.com/meteo-fr/j.php?MTID=meb76f2856631255680a2009f1542a808) )
 ### 12.30 Lunch
 
