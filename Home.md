@@ -46,21 +46,18 @@ Various exercises on how to configure the system for your needs, are available [
 ### Lectures 9.00 - 10.30 ( [Link](https://meteo.webex.com/meteo-fr/j.php?MTID=meb76f2856631255680a2009f1542a808) )
  * The hybrid24 project by ECMWF ( Michael Lange )
  * Code refactoring by MeteoFrance (Philippe Marginaud)
- * Basic GPU Profiling by BSC (Okke van Eck)
+ * Running a forecast on Lumi-G (Denis Haumont)
 
 ### 10.30 Coffee
 
 ### Exercises
- * Running a forecast on Lumi-G (Denis Haumont)
  * [GPU Profiling on Lumi-G](https://docs.google.com/presentation/d/1egpykWG5CVtbR0AFLSIY1I06aSB96m6hnKMy22NF_4o/edit?usp=sharing) (Okke van Eck, BSC)
-
+### 12.00 Summary of the training ( [Link](https://meteo.webex.com/meteo-fr/j.php?MTID=meb76f2856631255680a2009f1542a808) )
 ### 12.30 Lunch
 
 ### Exercises continued
 
 ### 15.30 Coffee
-### Closing 16.00 - 17.00 
- * Summary of the training
 
 ## Video connection details
 
