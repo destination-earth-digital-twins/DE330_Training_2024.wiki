@@ -58,6 +58,14 @@ Various exercises on how to configure the system for your needs, are available [
 [BSC_Assignment_Heat_Equation.pdf](https://github.com/user-attachments/files/15886281/BSC_Assignment_Heat_Equation.pdf)
 
 ### 12.00 Summary of the training ( [Link](https://meteo.webex.com/meteo-fr/j.php?MTID=meb76f2856631255680a2009f1542a808) )
+ * Organisers (one of them) view
+  * We've had/have the usual connection/account problems. 
+  * We have installation challenges, still one known user pending. General python conda/venv challenge.
+  * We had a lot of interested questions and discussions
+  * A lot of successful testing and trials and interest. Promising for the future
+  * The usual backlog when it comes to documentation but in large the system seems useable. Interesting times in DE330, and ACCORD.
+ * Participants view?
+
 ### 12.30 Lunch
 
 ### Exercises continued
