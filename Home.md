@@ -59,12 +59,13 @@ Various exercises on how to configure the system for your needs, are available [
 
 ### 12.00 Summary of the training ( [Link](https://meteo.webex.com/meteo-fr/j.php?MTID=meb76f2856631255680a2009f1542a808) )
  * Organisers (one of them) view
->   * We've had/have the usual connection/account problems. 
->   * We have installation challenges, still one known user pending. General python conda/venv challenge.
->   * We had a lot of interested questions and discussions
->   * A lot of successful testing and trials and interest. Promising for the future
->   * The usual backlog when it comes to documentation but in large the system seems useable. Interesting times in DE330, and ACCORD.
+>   * We've had/have the usual connection/account problems. Annoying, but a bit out of our hands...
+>   * We have installation challenges. General python conda/venv challenge, a general source of problems is to put loading of modules, or e.g. conda inits in .bashrc files or similar.
+>   * We had a lot of interested questions and discussions, thanks for being active!
+>   * The usual backlog when it comes to documentation but in large the system seems useable.
+>   * A lot of successful testing and trials and interest. Interesting times to come in DE330, and ACCORD.
  * Participants view?
+ * Recordings will be made available!
 
 ### 12.30 Lunch
 
