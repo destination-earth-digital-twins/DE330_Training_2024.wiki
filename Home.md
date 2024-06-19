@@ -44,8 +44,8 @@ Various exercises on how to configure the system for your needs, are available [
 ## Wednesday 19th of June : LUMI and GPU
 
 ### Lectures 9.00 - 10.30 ( [Link](https://meteo.webex.com/meteo-fr/j.php?MTID=meb76f2856631255680a2009f1542a808) )
- * The hybrid24 project by ECMWF ( Michael Lange )
- * Code refactoring by MeteoFrance (Philippe Marginaud)
+ * [The hybrid24 project by ECMWF](https://drive.google.com/file/d/1p73CH3zvTbY3v0trWEMh4xw_q5DNsuYi/view?usp=share_link) ( Michael Lange )
+ * [Code refactoring by MeteoFrance](https://drive.google.com/file/d/1l5_A3zepa_lgeayEL3_udYqDiUzWp9zh/view?usp=share_link) (Philippe Marginaud)
  * [Running a forecast on Lumi-G](https://docs.google.com/presentation/d/17fCvpUBAq9QcWJIzNAHM15wQIbcEypb7mYERD6FE3N4/edit#slide=id.g2e4912d4a1c_0_5) (Denis Haumont)
 
 ### 10.30 Coffee
