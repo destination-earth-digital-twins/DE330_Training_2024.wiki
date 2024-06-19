@@ -46,12 +46,13 @@ Various exercises on how to configure the system for your needs, are available [
 ### Lectures 9.00 - 10.30 ( [Link](https://meteo.webex.com/meteo-fr/j.php?MTID=meb76f2856631255680a2009f1542a808) )
  * The hybrid24 project by ECMWF ( Michael Lange )
  * Code refactoring by MeteoFrance (Philippe Marginaud)
- * [GPU Profiling on Lumi-G](https://docs.google.com/presentation/d/1egpykWG5CVtbR0AFLSIY1I06aSB96m6hnKMy22NF_4o/edit?usp=sharing) (Okke van Eck, BSC)
- * Running a forecast on Lumi-G (Denis Haumont)
+ * [Running a forecast on Lumi-G](https://docs.google.com/presentation/d/17fCvpUBAq9QcWJIzNAHM15wQIbcEypb7mYERD6FE3N4/edit#slide=id.g2e4912d4a1c_0_5)(Denis Haumont)
 
 ### 10.30 Coffee
 
 ### Exercises
+ * [GPU Profiling on Lumi-G](https://docs.google.com/presentation/d/1egpykWG5CVtbR0AFLSIY1I06aSB96m6hnKMy22NF_4o/edit?usp=sharing) (Okke van Eck, BSC)
+
  * GPU Profiling on Lumi-G (Okke van Eck, BSC)  
 [BSC_Assignment_Heat_Equation.pdf](https://github.com/user-attachments/files/15886281/BSC_Assignment_Heat_Equation.pdf)
 
