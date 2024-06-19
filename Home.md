@@ -54,7 +54,7 @@ Various exercises on how to configure the system for your needs, are available [
  * [GPU Profiling on Lumi-G](https://docs.google.com/presentation/d/1egpykWG5CVtbR0AFLSIY1I06aSB96m6hnKMy22NF_4o/edit?usp=sharing) (Okke van Eck, BSC)
 
 ### Exercises
- * GPU Profiling on Lumi-G (Okke van Eck, BSC)  
+ * GPU Profiling on Lumi-G: Heat Equation (Okke van Eck, BSC)  
 [BSC_Assignment_Heat_Equation.pdf](https://github.com/user-attachments/files/15886281/BSC_Assignment_Heat_Equation.pdf)
 
 ### 12.00 Summary of the training ( [Link](https://meteo.webex.com/meteo-fr/j.php?MTID=meb76f2856631255680a2009f1542a808) )
