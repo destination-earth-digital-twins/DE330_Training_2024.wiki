@@ -50,9 +50,10 @@ Various exercises on how to configure the system for your needs, are available [
 
 ### 10.30 Coffee
 
-### Exercises
+### Lectures 10:45-11:30
  * [GPU Profiling on Lumi-G](https://docs.google.com/presentation/d/1egpykWG5CVtbR0AFLSIY1I06aSB96m6hnKMy22NF_4o/edit?usp=sharing) (Okke van Eck, BSC)
 
+### Exercises
  * GPU Profiling on Lumi-G (Okke van Eck, BSC)  
 [BSC_Assignment_Heat_Equation.pdf](https://github.com/user-attachments/files/15886281/BSC_Assignment_Heat_Equation.pdf)
 
