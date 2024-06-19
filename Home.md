@@ -50,7 +50,7 @@ Various exercises on how to configure the system for your needs, are available [
 
 ### 10.30 Coffee
 
-### Lectures 10:45-11:30
+### Lectures 10:45-11:15
  * [GPU Profiling on Lumi-G](https://docs.google.com/presentation/d/1egpykWG5CVtbR0AFLSIY1I06aSB96m6hnKMy22NF_4o/edit?usp=sharing) (Okke van Eck, BSC)
 
 ### Exercises
